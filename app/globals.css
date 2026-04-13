@@ -1,1 +1,33 @@
 @import "tailwindcss";
+
+@theme {
+  --color-primary: #5BB8E8;
+  --color-secondary: #FFFFFF;
+  --color-accent: #F0A500;
+  --color-background: #FAFCFE;
+  --color-background-alt: #EDF5FB;
+  --color-text: #2C3E50;
+  --color-text-muted: #6B8291;
+  --color-border: #D6E8F5;
+
+  --color-porto-hero-from: #5BB8E8;
+  --color-porto-hero-to: #2A8FC4;
+  --color-porto-cta-from: #F0A500;
+  --color-porto-cta-to: #E09000;
+
+  /* Paleta inmobiliaria: catálogo, prueba social, ubicación */
+  --color-porto-navy: #1B3A5C;
+  --color-porto-gold: #C8A96E;
+  --color-porto-cream: #F8F6F2;
+  --color-porto-dark: #1A1A1A;
+
+  --font-sans: var(--font-inter);
+  --font-jakarta: var(--font-jakarta);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+  }
+}
